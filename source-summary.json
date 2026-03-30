@@ -1,0 +1,102 @@
+{
+  "appName": "PrevGestão Comercial",
+  "companyName": "Dantas & Filizola",
+  "tagline": "Inteligência comercial para contratos previdenciários",
+  "seededAt": "2026-03-29",
+  "seedRecordCount": 1490,
+  "historicalRange": {
+    "start": "2024-07-01",
+    "end": "2026-03-27"
+  },
+  "sourceWorkbook": "RELATORIO CONTRATOS.xlsx",
+  "sourceSheets": [
+    {
+      "sheet": "JUL24",
+      "records": 31
+    },
+    {
+      "sheet": "AGO24",
+      "records": 24
+    },
+    {
+      "sheet": "SET24",
+      "records": 63
+    },
+    {
+      "sheet": "OUT24",
+      "records": 70
+    },
+    {
+      "sheet": "NOV24",
+      "records": 80
+    },
+    {
+      "sheet": "DEZ24",
+      "records": 49
+    },
+    {
+      "sheet": "JAN25",
+      "records": 41
+    },
+    {
+      "sheet": "FEV25",
+      "records": 71
+    },
+    {
+      "sheet": "MAR25",
+      "records": 56
+    },
+    {
+      "sheet": "ABR25",
+      "records": 108
+    },
+    {
+      "sheet": "MAI25",
+      "records": 37
+    },
+    {
+      "sheet": "JUN25",
+      "records": 51
+    },
+    {
+      "sheet": "JUL25",
+      "records": 86
+    },
+    {
+      "sheet": "AGO25",
+      "records": 69
+    },
+    {
+      "sheet": "SET25",
+      "records": 56
+    },
+    {
+      "sheet": "OUT25",
+      "records": 153
+    },
+    {
+      "sheet": "NOV25",
+      "records": 42
+    },
+    {
+      "sheet": "DEZ25",
+      "records": 48
+    },
+    {
+      "sheet": "JAN26",
+      "records": 60
+    },
+    {
+      "sheet": "FEV26",
+      "records": 30
+    },
+    {
+      "sheet": "MARÇO26",
+      "records": 68
+    },
+    {
+      "sheet": "PLANILHA SALARIO MAT",
+      "records": 198
+    }
+  ]
+}
